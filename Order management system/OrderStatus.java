@@ -1,0 +1,3 @@
+public enum OrderStatus {
+    PENDING, ACCEPTED, PACKED, SHIPPED, DELIVERED, REJECTED
+}
